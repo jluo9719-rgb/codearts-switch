@@ -14,6 +14,7 @@ gateway/internal/server/switch_dist/*
 codearts2api-data.json
 *.exe
 *.zip
+*.docx
 *.bak.*
 .DS_Store
 *.log

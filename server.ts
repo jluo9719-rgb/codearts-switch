@@ -1698,6 +1698,24 @@ async function createApp() {
     handleInference('openai-chat', req, res)
   );
 
+  app.get('/download/CodeArts-Switch-LINUXDO-Guide.docx', (_req, res) => {
+    const filePath = path.resolve(process.cwd(), 'docs', 'CodeArts-Switch-LINUXDO-Guide.docx');
+    if (!fs.existsSync(filePath)) {
+      res.status(404).send('Guide file not found');
+      return;
+    }
+    res.download(filePath, '码道Switch-LINUXDO开源推广图文详解.docx');
+  });
+
+  app.get('/download/CodeArts-Switch-LINUXDO-v2.docx', (_req, res) => {
+    const filePath = path.resolve(process.cwd(), 'docs', 'CodeArts-Switch-LINUXDO-v2.docx');
+    if (!fs.existsSync(filePath)) {
+      res.status(404).send('Guide v2 file not found');
+      return;
+    }
+    res.download(filePath, '码道Switch-LINUXDO精简发帖版.docx');
+  });
+
   // Vite dev middleware or production static serving
   const isProd = process.env.NODE_ENV === 'production' || process.argv.includes('--prod');
   if (!isProd) {

@@ -4,7 +4,6 @@
 
 **把华为云 CodeArts（码道）免费积分与主力大模型，一键接入 Claude Code、Codex 与 DeepSeek Harness 的 Windows 独立桌面客户端**
 
-[![LINUX DO 社区](https://img.shields.io/badge/Community-LINUX%20DO-1C1C1E?logo=linux&logoColor=white)](https://linux.do)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE)
 [![Tauri v2](https://img.shields.io/badge/Desktop-Tauri%20v2-24C8D8?logo=tauri&logoColor=white)](./src-tauri)
 [![Go 1.24](https://img.shields.io/badge/Gateway-Go%201.24-00ADD8?logo=go&logoColor=white)](./gateway)
