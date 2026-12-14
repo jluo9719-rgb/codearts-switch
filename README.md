@@ -226,6 +226,7 @@ Kimi 等模型对 OpenAI 工具调用消息序列校验极其严格。从 `v1.0.
 
 ## 八、版本更新记录
 
+- **`v1.0.3`**：修复 Codex 桌面端与新版 CLI 仅回复文字不执行工具的问题——完整打通 `custom`（如 `apply_patch`）、`local_shell`、`shell` 工具转换与回传，支持数组形态 `function_call_output`、透传 `tool_choice` / `parallel_tool_calls`、合并多段 `developer` 技能消息，并将 `/v1/responses` 升级为实时真流式 SSE 转发（带推理与工具参数流式输出）。
 - **`v1.0.2`**：修复 Claude Code 使用 `kimi-k3.1-pro` 等严格校验模型时的 `HTTP 400 (tool_call_ids did not have response messages)`；修复混合 `tool_result` + 文本块顺序、自动补齐中断遗留工具回应、修复流式连续多 `tool_use` 块切换，并为 `/v1/responses` 同步接入消息序列校验与 Go 协议单测。
 - **`v1.0.1`**：新增 Codex 桌面端未知模型自动回落（与 Claude Code / `dsh` 隔离）与配置持久化；新增 `model_aliases` 可视化编辑与 GitHub Releases 版本更新检查；修复日志/密钥时间戳显示及登录端口保存问题。
 - **`v1.0.0`**：首个 Tauri v2 + Go Sidecar 独立窗口桌面版，支持华为云浏览器 OAuth 一键登录、Claude Code / Codex / DeepSeek Harness 双模式切换与 GitHub Actions 云端自动打包发布。
